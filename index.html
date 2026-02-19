@@ -92,7 +92,7 @@
                 strokeWidth: 2
             });
 
-            // Guardamos o tipo dentro do objeto para o cálculo depois
+            
             planeta.data.tipoParticula = tipo;
 
             planeta.onMouseDrag = function(event) {
@@ -131,7 +131,7 @@
                         if (distancia > 15) {
                             var intensidade = (10000 * (obj.bounds.width / 2)) / (distancia * distancia);
 
-                            // USANDO A ETIQUETA 'data' QUE CRIAMOS
+                            
                             if (selectCampo.value === "eletrico" && obj.data.tipoParticula === "eletron") {
                                 intensidade *= -1; // Repele se for elétron
                             }
@@ -154,7 +154,7 @@
                         new paper.Path.Circle({ center: destino, radius: 1.2, fillColor: seta.strokeColor });
 
                         var magnitude = forcaTotal.length; // O tamanho da "flecha"
-                        var limite = maxLen / 2;           // A metade do máximo (seu "metade do máximo")
+                        var limite = maxLen / 2;           
 
                         if (magnitude > limite) {
                             seta.strokeColor = 'red';      // Força intensa
@@ -179,4 +179,5 @@
     };
     </script>
 </body>
+
 </html>
